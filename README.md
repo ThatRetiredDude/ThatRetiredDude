@@ -1,5 +1,49 @@
-## Hi there 👋
+# ThatRetiredDude
 
+> **"2027 prediction: Legacy bug bounty platforms embrace end-to-end automation — or they're gone by 2028. Standardize reports. Lift the caps. Let them flow."** @ThatRetiredDude
+
+> *"If you dislike change, you're going to dislike irrelevance even more."* — Gen. Eric Shinseki
+
+---
+
+## Doctrine: Maneuver Warfare in AppSec
+
+Most of modern vulnerability management is still fighting **attrition warfare** with industrial-age bureaucracy—manual triage queues, arbitrary submission caps, and 90-day disclosure clocks.
+
+*MCDP 1 (Warfighting)* teaches a different reality:
+
+### 1. The Nature vs. The Character of Conflict
+The **nature of war** never changes. It is a clash of opposing wills defined by friction, uncertainty, fluidity, and disorder. What changes—violently and continuously—is the **character of war**: the environment, the technology, and the speed of engagement.
+
+Autonomous agents haven't changed the *nature* of offensive and defensive security; they have shattered its *character*. Defending an automated battlespace with human-paced ticket queues is static trench defense against mechanized maneuver.
+
+### 2. Tempo & The OODA Loop
+In maneuver warfare, **speed is a weapon** and **time is a critical vulnerability**. Victory belongs to the side that generates superior **tempo**—cycling through *Observe, Orient, Decide, Act* faster than the adversary can react.
+
+When you operate inside an opponent's decision cycle, they don't just fall behind; their situational awareness collapses. Legacy bug bounty programs deliberately throttle friendly tempo—capping researchers, debating CVSS semantics for weeks, and bottlenecking intake through human gatekeepers—while adversaries automate reconnaissance and exploitation at machine speed.
+
+### 3. The 80% Patch Now > The 100% Patch in Q3
+*MCDP 1* is explicit: waiting for 100% certainty on a fluid battlefield guarantees you act too late.
+
+> *"A good plan violently executed now is better than a perfect plan executed next week."* — Gen. George S. Patton (cited in *MCDP 1*)
+
+In software defense, momentum is survival. Shipping an **80% mitigation in minutes**—closing the exploitable surface, deploying the guardrail, and iterating forward—beats spending three months in committee crafting an architecturally pristine patch while the vulnerability sits exposed in production.
+
+If machine-speed vulnerability discovery makes legacy security teams uncomfortable, imagine how they'll feel when they're irrelevant. **Standardize the telemetry. Lift the caps. Automate triage-to-patch. Let them flow.**
+
+---
+
+## Public Builds
+
+* **[TokenStation5](https://github.com/ThatRetiredDude/TokenStation5)** — Turns a PlayStation 5 into a Tailscale-connected AI endpoint, powered by `ts5`: a from-scratch C++/Vulkan inference engine built specifically for the PS5's RDNA 2 GPU (not `llama.cpp`).
+* **[BlueClues](https://github.com/ThatRetiredDude/BlueClues)** — Bluetooth pattern-of-life analysis and counter-surveillance for iPhone.
+* **[ps5-relapse-selfhost](https://github.com/ThatRetiredDude/ps5-relapse-selfhost)** — Home-server DNS + Nginx packaging for self-hosting the PS5 Relapse environment cleanly without vendoring exploit code or payloads.
+
+---
+
+## Below the Surface
+
+Not everything lives in public repos—additional patent-pending technology is currently in active development and not yet ready for public release.
 <!--
 **ThatRetiredDude/ThatRetiredDude** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
