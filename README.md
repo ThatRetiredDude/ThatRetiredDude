@@ -27,6 +27,9 @@ When you operate inside an opponent's decision cycle, they don't just fall behin
 
 In software defense, momentum is survival. Shipping an **80% mitigation in minutes**—closing the exploitable surface, deploying the guardrail, and iterating forward—beats spending three months in committee crafting an architecturally pristine patch while the vulnerability sits exposed in production.
 
+### 4. Willful Blindness Is Not a Defense
+Lack of resources is a constraint; having the capital, compute, and capability to audit your own code and failing to do so is **gross negligence**. Choosing not to run continuous discovery against code you ship—or throttling external researchers so your risk ledger stays artificially clean—does not buy plausible deniability. It is **deliberate ignorance**, **willful blindness**, and **reckless disregard** for a baseline **duty of care**: **culpable negligence** that hands adversaries first look at exposures you had every means to find yourself.
+
 If machine-speed vulnerability discovery makes legacy security teams uncomfortable, imagine how they'll feel when they're irrelevant. **Standardize the telemetry. Lift the caps. Automate triage-to-patch. Let them flow.**
 
 ---
