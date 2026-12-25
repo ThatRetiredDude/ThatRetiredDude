@@ -4,7 +4,7 @@
 
 ---
 
-## Doctrine: Maneuver Warfare in AppSec
+## Doctrine: Maneuver Warfare in Cyber Defense
 
 Most of modern vulnerability management is still fighting **attrition warfare** with industrial-age bureaucracy—manual triage queues, arbitrary submission caps, and 90-day disclosure clocks.
 
