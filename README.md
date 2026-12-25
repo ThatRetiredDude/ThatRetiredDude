@@ -38,12 +38,6 @@ If machine-speed vulnerability discovery makes legacy security teams uncomfortab
 
 * **[Δt (`delta-t`)](https://github.com/ThatRetiredDude/delta-t)** — Defender vs. Attacker Time Margin (`Δt = τ_A − τ_D`): automated `CARVER-V` target-centric vulnerability triage, standalone `MT` (Mitigation Tempo) CVSS overlay, and CISA SSVC scoring in zero-dependency Python.
 
-<p align="center">
-  <a href="https://github.com/ThatRetiredDude/delta-t">
-    <img src="https://raw.githubusercontent.com/ThatRetiredDude/delta-t/main/assets/delta-t-demo.png" alt="Δt (delta-t) live terminal readout" width="860">
-  </a>
-</p>
-
 * **[TokenStation5](https://github.com/ThatRetiredDude/TokenStation5)** — Turns a PlayStation 5 into a Tailscale-connected AI endpoint, powered by `ts5`: a from-scratch C++/Vulkan inference engine built specifically for the PS5's RDNA 2 GPU (not `llama.cpp`).
 * **[BlueClues](https://github.com/ThatRetiredDude/BlueClues)** — Bluetooth pattern-of-life analysis and counter-surveillance for iPhone.
 * **[ps5-relapse-selfhost](https://github.com/ThatRetiredDude/ps5-relapse-selfhost)** — Home-server DNS + Nginx packaging for self-hosting the PS5 Relapse environment cleanly without vendoring exploit code or payloads.
